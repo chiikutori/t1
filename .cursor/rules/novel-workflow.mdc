@@ -1,0 +1,8 @@
+---
+description: Automatically resume and maintain the AI-assisted novel workspace
+alwaysApply: true
+---
+
+At the start of every session in this repository, automatically follow root `START_HERE.md`: inspect current GitHub state, read progress snapshots, resume existing branches/PRs, and load relevant canon. Do not ask the user for a bootstrap prompt or file list.
+
+Root `AGENTS.md` is the single authoritative workflow. The user focuses on story content; AI maintains all character, location, scene, event, reference, index, and progress files. Content PRs require user review. Pure system PRs may be self-reviewed and merged by AI only after checks pass.
