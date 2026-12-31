@@ -1,6 +1,6 @@
 # 第一部小說工作區｜AI 協作小說創作
 
-這個倉庫是第一部正式小說創作工作區（NOVEL）。原模板來源為 [chiikutori/t1](https://github.com/chiikutori/xiaoshuo1)。書名、題材與故事核心尚未決定；請在本倉庫逐步探索和創作。
+這個倉庫是第一部正式小說創作工作區（NOVEL）。原模板來源為 [chiikutori/xiaoshuo1](https://github.com/chiikutori/xiaoshuo1)。書名、題材與故事核心尚未決定；請在本倉庫逐步探索和創作。
 
 每部小說都使用獨立 repository，分別保存自己的 Canon、人物、章節、進度、引導、分支、PR 和 CI。本倉庫只管理本作品；通用模板維護仍在 chiikutori/xiaoshuo1 進行。
 
@@ -18,9 +18,9 @@
 |---|---|
 | 專案 | 正式小說工作區已初始化；尚未設定題材、故事核心或正文。 |
 | 小說名稱 | 第一部小說（暫未命名） |
-| GitHub 倉庫 | [chiikutori/xiaoshuo1](https://github.com/chiikutori/xiaoshuo1) |
+| GitHub 倉庫 | [chiikutori/t1](https://github.com/chiikutori/t1) |
 | 活躍工作 | 目前沒有進行中的任務 |
-| PR 列表 | [查看未完成 PR](https://github.com/chiikutori/xiaoshuo1/pulls?q=is%3Aopen) |
+| PR 列表 | [查看未完成 PR](https://github.com/chiikutori/t1/pulls?q=is%3Aopen) |
 
 ### 創作資料概況
 
