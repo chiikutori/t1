@@ -1,10 +1,10 @@
-# 小說工作區模板｜AI 協作小說模板
+# 第一部小說工作區｜AI 協作小說創作
 
-這個倉庫已設定為 GitHub Template repository，**只保存空白系統骨架，不在此創作小說**。請使用 GitHub 首頁的 **Use this template → Create a new repository** 建立實際小說倉庫，再讓 AI 連接並操作新倉庫。
+這個倉庫是第一部正式小說創作工作區（NOVEL）。原模板來源為 [chiikutori/t1](https://github.com/chiikutori/xiaoshuo1)。書名、題材與故事核心尚未決定；請在本倉庫逐步探索和創作。
 
-每部小說都使用獨立 repository，分別保存自己的 Canon、人物、章節、進度、引導、分支、PR 和 CI。模板不會自動同步更新到已建立的小說倉庫。
+每部小說都使用獨立 repository，分別保存自己的 Canon、人物、章節、進度、引導、分支、PR 和 CI。本倉庫只管理本作品；通用模板維護仍在 chiikutori/xiaoshuo1 進行。
 
-> 注意：儀表板中的空白起步引導是供新小說倉庫使用的流程示例；本 TEMPLATE 倉庫本身不啟動小說創作。
+> 本倉庫角色為 NOVEL。尚未確認的故事點子只作提案，不會自動成為 Canon。
 
 <!-- NOVEL_DASHBOARD:START -->
 
@@ -16,8 +16,8 @@
 
 | 項目 | 目前狀態 |
 |---|---|
-| 專案 | 模板骨架已完成；本倉庫只供複製建立新小說，不在此進行創作。 |
-| 小說名稱 | 小說工作區模板 |
+| 專案 | 正式小說工作區已初始化；尚未設定題材與故事核心。 |
+| 小說名稱 | 第一部小說（暫未命名） |
 | GitHub 倉庫 | [chiikutori/xiaoshuo1](https://github.com/chiikutori/xiaoshuo1) |
 | 活躍工作 | 目前沒有進行中的任務 |
 | PR 列表 | [查看未完成 PR](https://github.com/chiikutori/xiaoshuo1/pulls?q=is%3Aopen) |
